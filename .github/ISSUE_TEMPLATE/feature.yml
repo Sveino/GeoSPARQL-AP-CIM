@@ -1,0 +1,28 @@
+name: Feature
+description: "A suggestion or need for something new or improved: a term, profile, constraint, example or document."
+type: Feature
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for your suggestion. Please search the existing issues first. When a suggestion is accepted, the maintainers plan the work as one or more tasks."
+  - type: textarea
+    id: need
+    attributes:
+      label: What is needed?
+      description: The need or use case, in your own words.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: "Optional: how it could be done, for example the terms or constraints concerned."
+    validations:
+      required: false
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      description: "Optional: related standards, documents or issues."
+    validations:
+      required: false

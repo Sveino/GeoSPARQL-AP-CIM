@@ -1,0 +1,5 @@
+= Examples
+
+This folder holds examples of data that conforms to the profiles, one subfolder per kind of example:
+
+* link:instance/README.adoc[`instance/`]: small, synthetic example datasets, one folder per dataset (<Dataset>/), each with trig/ (master, with manifest.ttl), cimxml/ and jsonld/.

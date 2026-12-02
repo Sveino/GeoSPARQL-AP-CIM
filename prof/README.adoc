@@ -1,0 +1,15 @@
+= Profile descriptions
+
+This folder holds one DX-PROF description per profile, listing its resources (vocabulary, constraints, reasoning rules, schemas, examples, documentation) and their roles; a repository may hold several profiles, so there is no single root profile file.
+
+[cols="1,3"]
+|===
+|PROF role |prof:Profile (the profile itself, with its resources and their roles)
+|Master format |Turtle
+|Generated formats |RDF/XML, JSON-LD
+|File names |<Profile>-AP-Prof.ttl
+|===
+
+There is one folder per format: `ttl/` (Turtle), `rdf/` (RDF/XML), `jsonld/` (JSON-LD), `linkml/` (LinkML).
+
+See link:../docs/SerialisationAndDistribution.adoc[Serialisation and distribution] for the master and generated formats, and link:../docs/ApplicationProfileNaming.adoc[Application profile naming] for the file names.

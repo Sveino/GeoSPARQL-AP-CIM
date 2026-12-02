@@ -1,0 +1,5 @@
+= Vocabulary: RDF/XML
+
+RDF/XML files (`.rdf`) of the vocabulary: generated from the master, for backward compatibility.
+
+The files in this folder are generated from `../ttl/`; do not edit them. Each file states in its header that it is generated, and from which master file.

@@ -1,0 +1,5 @@
+= Schemas
+
+This folder holds the exchange schemas of the profiles, one subfolder per schema language:
+
+* link:geojson/README.adoc[`geojson/`]: JSON Schemas for exchanging data that conforms to a profile as GeoJSON (RFC 7946), from GIS to the CIM.

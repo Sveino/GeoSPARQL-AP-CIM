@@ -1,0 +1,5 @@
+= Reasoning rules: JSON-LD
+
+JSON-LD files (`.jsonld`) of the reasoning rules: generated from the master, for forward compatibility.
+
+The files in this folder are generated from `../ttl/`; do not edit them. Each file states in its header that it is generated, and from which master file.

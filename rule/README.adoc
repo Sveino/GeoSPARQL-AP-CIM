@@ -1,0 +1,15 @@
+= Reasoning rules
+
+This folder holds the reasoning rules of each profile (cimr): rules that derive additional statements from the data.
+
+[cols="1,3"]
+|===
+|PROF role |rules (a custom role: DX-PROF has no standard role for rules)
+|Master format |Turtle
+|Generated formats |RDF/XML, JSON-LD
+|File names |<Profile>-AP-Rule.ttl
+|===
+
+There is one folder per format: `ttl/` (Turtle), `rdf/` (RDF/XML), `jsonld/` (JSON-LD), `linkml/` (LinkML).
+
+See link:../docs/SerialisationAndDistribution.adoc[Serialisation and distribution] for the master and generated formats, and link:../docs/ApplicationProfileNaming.adoc[Application profile naming] for the file names.

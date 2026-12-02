@@ -1,0 +1,3 @@
+= Reasoning rules: LinkML
+
+LinkML files (`.yaml`) of the reasoning rules: may become the master for the Turtle files; used to generate schemas.

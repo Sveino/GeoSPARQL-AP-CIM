@@ -1,0 +1,24 @@
+= GeoSPARQL to CIM
+:toc:
+
+This document records every change between GeoSPARQL and the CIM-shaped copy of its vocabulary (`voc/ttl/`) and profile (`prof/ttl/`) in this repository.
+
+== Principles
+
+* The copy starts from the GeoSPARQL 1.1 RDF (Apache License 2.0). GeoSPARQL 1.3 items are referenced, not copied.
+* Each item is removed or added only so that the copy follows the rules of the future CIM RDFS. The reason links to the rule concerned.
+* Errors in the GeoSPARQL files that are taken over (for example undeclared prefixes) are fixed only in the copy, never in the source, and each fix is recorded here.
+* Every derived resource carries `prov:wasDerivedFrom` and `dcterms:source`, pointing to the original GeoSPARQL IRI.
+* The sources and their licences are acknowledged in link:../ACKNOWLEDGEMENTS.adoc[ACKNOWLEDGEMENTS.adoc] and link:../NOTICE[NOTICE].
+
+== Changes
+
+[cols="2,1,3,1",options="header"]
+|===
+|Item |Change |Reason (CIM RDFS rule) |Scope
+
+4+|No changes yet.
+|===
+
+Change:: `removed`, `added` or `fixed`.
+Scope:: `1.1` or `1.3`: the GeoSPARQL version the change concerns.

@@ -1,0 +1,54 @@
+= Serialisation and Distribution
+:toc:
+
+== Master and generated formats
+
+Each kind of content has one master format, which is edited. The other formats are generated from it and are not edited by hand.
+
+[cols="2,2,2,3",options="header"]
+|===
+|Folder |PROF role |Master |Generated
+
+|`voc/` |role:vocabulary |Turtle |RDF/XML, JSON-LD
+|`cons/` |role:constraints (and role:validation) |Turtle |RDF/XML, JSON-LD
+|`prof/` |prof:Profile (the profile itself, with its resources and their roles) |Turtle |RDF/XML, JSON-LD
+|`rule/` |rules (a custom role: DX-PROF has no standard role for rules) |Turtle |RDF/XML, JSON-LD
+|`schema/geojson/` |role:schema |JSON Schema |none
+|`map/` |role:mapping |to be decided |none
+|`example/instance/` |role:example |TriG |CIM XML, JSON-LD
+|`docs/` |role:specification and role:guidance |AsciiDoc |none
+|===
+
+DX-PROF has no standard role for reasoning rules. The resources in `rule/` therefore have a custom role, `rules`, which will be defined in the repository's own namespace once that namespace is decided.
+
+== Why these formats
+
+Turtle is the master::
+The vocabulary, the constraints, the reasoning rules and the profile descriptions are written in Turtle: it is readable, compact, and compares well line by line in version control. LinkML may become the master for the Turtle files later; it is also used to generate schemas.
+
+RDF/XML is generated, for backward compatibility::
+Existing tools and exchanges for the Common Information Model read RDF/XML.
+
+JSON-LD is generated, for forward compatibility::
+JSON-LD lets web and data-space tools use the same content as JSON.
+
+TriG is the master for instance data::
+No existing tool handles the new data yet, so the examples are written by hand in TriG, with the dataset header and manifest in `manifest.ttl`. CIM XML is generated for backward compatibility, and JSON-LD for forward compatibility.
+
+JSON Schema is the master for the GeoJSON exchange::
+GeoJSON is how GIS tools exchange features. A JSON Schema states what a GeoJSON document must contain to be read into the CIM; nothing is generated from it yet.
+
+== Generated files
+
+Generated files are committed for now, so that every format can be read directly in the repository. Each generated file is marked as generated: its header states that it is generated and from which master file. Change the master, then generate the other formats again.
+
+== Instance examples
+
+Each example dataset has its own folder under `example/instance/`, named after link:DatasetNaming.adoc[Dataset naming]:
+
+----
+example/instance/<Dataset>/
+├── trig/     master, with manifest.ttl
+├── cimxml/   generated, for backward compatibility
+└── jsonld/   generated, for forward compatibility
+----

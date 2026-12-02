@@ -1,0 +1,15 @@
+= Vocabulary
+
+This folder holds the vocabulary of each profile: the classes, attributes and enumerations it uses, and the extensions it proposes.
+
+[cols="1,3"]
+|===
+|PROF role |role:vocabulary
+|Master format |Turtle
+|Generated formats |RDF/XML, JSON-LD
+|File names |<Profile>-AP-Voc.ttl
+|===
+
+There is one folder per format: `ttl/` (Turtle), `rdf/` (RDF/XML), `jsonld/` (JSON-LD), `linkml/` (LinkML).
+
+See link:../docs/SerialisationAndDistribution.adoc[Serialisation and distribution] for the master and generated formats, and link:../docs/ApplicationProfileNaming.adoc[Application profile naming] for the file names.

@@ -1,0 +1,13 @@
+= Mappings
+
+This folder holds alignments between the CIM and GeoSPARQL, first `cim:Location` and `geo:Geometry`, and later between IFC and GeoSPARQL 1.3. It is a placeholder: no alignment is published yet.
+
+[cols="1,3"]
+|===
+|PROF role |role:mapping
+|Master format |to be decided
+|Generated formats |none
+|File names |to be decided
+|===
+
+See link:../docs/SerialisationAndDistribution.adoc[Serialisation and distribution] for the master and generated formats, and link:../docs/ApplicationProfileNaming.adoc[Application profile naming] for the file names.

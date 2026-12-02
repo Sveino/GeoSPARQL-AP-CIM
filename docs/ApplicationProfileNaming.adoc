@@ -1,0 +1,50 @@
+= Application Profile Naming
+:toc:
+
+== Principle
+
+File names are for people only. Tools shall not decode metadata from a file name. Machine interpretation uses the metadata in the file header and the manifest, which references all the artefacts of a dataset.
+
+== Naming convention
+
+A file name is linked to the dataset information in the file header:
+
+----
+<dcterms:publisher>_<dcterms:title>_<owl:versionInfo>.<mediaType>
+----
+
+The title is the profile name followed by tokens that state the kind of artefact:
+
+[cols="1,4",options="header"]
+|===
+|Token |Meaning
+
+|`AP` |application profile
+|`Voc` |vocabulary (the classes, attributes and enumerations of the profile)
+|`Con-Simple` |constraints generated from the vocabulary (cardinalities and datatypes)
+|`Con-Complex` |constraints that need expert modification
+|`Con-Validation` |validation constraints
+|`Rule` |reasoning rules
+|`Prof` |profile description (DX-PROF)
+|===
+
+The tokens and the profile names of the existing application profiles are kept unchanged, so that a file can be recognised across libraries.
+
+== Main branch and releases
+
+This section is an addition to the convention above.
+
+On the main branch, file names carry *no publisher and no version*: git follows the changes to a file only while its name stays the same. The version is in the file header (`owl:versionInfo`, `dcterms:conformsTo` and related fields), for machines.
+
+Examples on the main branch:
+
+* `GeoSPARQL-AP-Voc.ttl`, `GeoSPARQL-AP-Con-Simple.ttl`, `GeoSPARQL-AP-Con-Complex.ttl`, `GeoSPARQL-AP-Con-Validation.ttl`, `GeoSPARQL-AP-Rule.ttl`, `GeoSPARQL-AP-Prof.ttl`
+* `GeoSPARQLStrict-AP-Voc.ttl`, `GeoSPARQLStrict-AP-Con-Simple.ttl`, `GeoSPARQLStrict-AP-Con-Complex.ttl`, `GeoSPARQLStrict-AP-Con-Validation.ttl`, `GeoSPARQLStrict-AP-Rule.ttl`, `GeoSPARQLStrict-AP-Prof.ttl`
+
+Release artefacts are named
+
+----
+<publisher>_<title>_<versionInfo>.<ext>
+----
+
+with the publisher token *SveinOlsen* (no spaces, for file names). The publisher itself, *Svein Olsen*, is the `dcterms:publisher` in the file headers. The version is set at release.

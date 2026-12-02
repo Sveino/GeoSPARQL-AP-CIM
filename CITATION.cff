@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this specification, please cite it as below."
+title: "GeoSPARQL-AP-CIM"
+abstract: "CIM Application Profile from GeoSPARQL."
+type: dataset
+version: "0.0.0"
+license: Apache-2.0
+repository-code: "https://github.com/Sveino/GeoSPARQL-AP-CIM"
+authors:
+  - name: "Svein Olsen"

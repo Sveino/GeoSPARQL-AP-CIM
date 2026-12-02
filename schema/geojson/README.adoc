@@ -1,0 +1,13 @@
+= GeoJSON schemas
+
+This folder holds JSON Schemas for exchanging data that conforms to a profile as GeoJSON (RFC 7946), from GIS to the CIM.
+
+[cols="1,3"]
+|===
+|PROF role |role:schema
+|Master format |JSON Schema
+|Generated formats |none
+|File names |<Profile>-AP-Schema.json
+|===
+
+See link:../../docs/SerialisationAndDistribution.adoc[Serialisation and distribution] for the master and generated formats, and link:../../docs/ApplicationProfileNaming.adoc[Application profile naming] for the file names.

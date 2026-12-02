@@ -1,0 +1,29 @@
+name: Bug
+description: "An error in something published: a vocabulary, profile, constraint, example or document."
+type: Bug
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for reporting an error. Please search the existing issues first. Do not report security vulnerabilities here: see the security policy."
+  - type: input
+    id: location
+    attributes:
+      label: Where is the error?
+      description: The file, term or section, with a link if you can.
+      placeholder: "voc/ttl/…, or a term IRI"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: What you found, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: "Optional: an example, a validation report, or a reference to the standard concerned."
+    validations:
+      required: false

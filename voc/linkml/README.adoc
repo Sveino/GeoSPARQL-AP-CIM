@@ -1,0 +1,3 @@
+= Vocabulary: LinkML
+
+LinkML files (`.yaml`) of the vocabulary: may become the master for the Turtle files; used to generate schemas.

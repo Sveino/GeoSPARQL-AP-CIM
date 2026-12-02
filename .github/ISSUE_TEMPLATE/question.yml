@@ -1,0 +1,20 @@
+name: Question
+description: A request for information or clarification.
+type: Question
+body:
+  - type: markdown
+    attributes:
+      value: "Please search the existing issues and the documentation first."
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: "Optional: what you are working on, and what you have looked at already."
+    validations:
+      required: false

@@ -1,0 +1,36 @@
+= GeoSPARQL versions
+:toc:
+
+This document explains which version of GeoSPARQL each part of this repository builds on.
+
+== Versions
+
+GeoSPARQL 1.1 (baseline)::
+The current OGC standard, OGC 22-047r1 (http://www.opengis.net/doc/IS/geosparql/1.1). Its RDF (ontology, vocabularies, SHACL validator and profile) is published through the OGC Definitions Service under the Apache License 2.0. The CIM-shaped copy in this repository starts from it.
+
+ISO 19186-1 (= GeoSPARQL 1.1)::
+ISO's co-adoption of GeoSPARQL 1.1, a draft under development and not yet published (https://committee.iso.org/standard/32591.html). It differs only in styling and non-normative text, and its RDF is the same as that of 1.1.
+
+GeoSPARQL Next (1.3, draft)::
+The draft that will replace 1.1, expected as an OGC standard in late 2026 or early 2027 and then proposed for ISO co-adoption (https://opengeospatial.github.io/ogc-geosparql/). Its RDF adds the RCC9 relations and alignments to other vocabularies. Its specification text adds, among other things, EWKB literals with 3D, further non-topological functions, a 3D extension with extrusion functions, Z and M coordinate functions and functions for the patches of polyhedral surfaces. These 3D items are not yet in its RDF. GeoSPARQL Next is the basis for 3D equipment models aligned with BIM (IFC).
+
+== Profiles and versions
+
+[cols="2,1,3",options="header"]
+|===
+|Profile |Targets |Notes
+
+|Base profile
+|1.1
+|Features and geometries; `geo:asWKT` optional.
+
+|Stricter profile
+|1.1
+|As the base profile, with `geo:asWKT` mandatory.
+|===
+
+Where a feature exists only in GeoSPARQL 1.3, it is marked as such where it is used, and it is referenced, not copied: GeoSPARQL Next is published under the OGC Document License Agreement, not under the licence of this repository.
+
+== Relation to the CIM-shaped copy
+
+The vocabulary in `voc/ttl/` and the profile descriptions in `prof/ttl/` start from the GeoSPARQL 1.1 RDF. Every removal and addition is recorded in link:GeoSPARQLToCIM.adoc[GeoSPARQL to CIM], with the GeoSPARQL version it concerns.
