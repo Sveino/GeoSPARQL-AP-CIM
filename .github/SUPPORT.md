@@ -23,7 +23,7 @@ If you encounter an issue, have a question, or need assistance, please follow th
 
 ## Security Issues
 
-If you find a security vulnerability, **do not report it in a public issue**. Instead, follow the responsible disclosure process outlined in the **[Security Policy](https://github.com/Sveino/GeoSPARQL-AP-CIM/blob/main/SECURITY.md)**.
+If you find a security vulnerability, **do not report it in a public issue**. Instead, follow the responsible disclosure process outlined in the **[Security Policy](https://github.com/Sveino/GeoSPARQL-AP-CIM/blob/main/.github/SECURITY.md)**.
 
 ## Feature Requests
 

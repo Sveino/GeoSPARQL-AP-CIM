@@ -6,7 +6,7 @@ Thank you for your interest in contributing to this project! We value your contr
 
 All contributors are expected to adhere to our project's Code of Conduct. Please read it before contributing:
 
-- **[Code of Conduct](https://github.com/Sveino/GeoSPARQL-AP-CIM/blob/main/CODE_OF_CONDUCT.md)**
+- **[Code of Conduct](https://github.com/Sveino/GeoSPARQL-AP-CIM/blob/main/.github/CODE_OF_CONDUCT.md)**
 
 ## Contribution Guidelines
 
@@ -26,7 +26,7 @@ All contributors are expected to adhere to our project's Code of Conduct. Please
 
 Before contributing, you must agree to the Developer Certificate of Origin (DCO). This ensures that all contributions are properly licensed and attributable:
 
-- **[Developer Certificate of Origin](https://github.com/Sveino/GeoSPARQL-AP-CIM/blob/main/DCO)**
+- **[Developer Certificate of Origin](https://github.com/Sveino/GeoSPARQL-AP-CIM/blob/main/.github/DCO)**
 
 ## Licence
 
@@ -36,19 +36,19 @@ By contributing to this project, you agree that your contributions will be licen
 
 The project follows a structured governance model. Refer to the governance document for more details on roles, responsibilities, and decision-making processes:
 
-- **[Governance](https://github.com/Sveino/GeoSPARQL-AP-CIM/blob/main/GOVERNANCE.adoc)**
+- **[Governance](https://github.com/Sveino/GeoSPARQL-AP-CIM/blob/main/.github/GOVERNANCE.adoc)**
 
 ## Security
 
 If you discover a security vulnerability, please follow the responsible disclosure process outlined in our security policy:
 
-- **[Security Policy](https://github.com/Sveino/GeoSPARQL-AP-CIM/blob/main/SECURITY.md)**
+- **[Security Policy](https://github.com/Sveino/GeoSPARQL-AP-CIM/blob/main/.github/SECURITY.md)**
 
 ## Support
 
 For questions, issues, or general discussions, refer to the support guidelines:
 
-- **[Support Guidelines](https://github.com/Sveino/GeoSPARQL-AP-CIM/blob/main/SUPPORT.md)**
+- **[Support Guidelines](https://github.com/Sveino/GeoSPARQL-AP-CIM/blob/main/.github/SUPPORT.md)**
 
 ## Submitting Changes
 
